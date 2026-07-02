@@ -1,0 +1,4 @@
+&int_codec {
+	qcom,msm-hs-micbias-type = "internal";
+	qcom,msm-spk-ext-pa = <&tlmm 96 0>;
+};
